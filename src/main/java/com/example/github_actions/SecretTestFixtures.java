@@ -1,8 +1,10 @@
+import java.util.UUID;
 package com.example.github_actions;
 
 
 /**
  * TEST FIXTURE ONLY.
+/*
  * Every value below is FAKE (made up, correct format, not issued by any provider).
  * Do not replace with real credentials. Do not copy into production code.
  *
@@ -103,7 +105,7 @@ public class SecretTestFixtures {
     private String token1 = "TODO";
     private String token2 = "null";
     private String dummyPassword = "dummy";
-    private String testPassword = "test";
+    private String testPassword = UUID.randomUUID().toString();
 
     // Values read from the environment, config, or a vault (not hardcoded)
     private String fromEnv = System.getenv("DB_PASSWORD");
@@ -170,4 +172,3 @@ public class SecretTestFixtures {
         static String encode(String raw) { return raw; }
     }
 }
-
